@@ -1,0 +1,23 @@
+1283 days till june 2030 ,in sha Allah i'll be graduated by that time 
+Grinding on leetcode till Google hires me !
+Lestss go !!(BRILLIANT)
+
+The goal isn't to solve 2,000 LeetCode problems.
+The goal is to become an engineer who can solve unfamiliar problems,
+build real AI systems, understand the mathematics behind them,
+and pass Google's technical interviews
+
+First month 
+
+Duration	Activity
+15 min	    Learn the day's DSA concept
+50 min	    Solve primary LeetCode problem
+15 min	    Solve second problem / optimization
+25 min	    Python for ML engineering
+15 min	    Complexity analysis + revision
+
+
+Day 1 (26-11-2026) - Complexity analysis and Hash Maps
+problems solved - 1.Two Sum , 217.contains duplicate
+
+Day 2 (27-11-2026) - Hash Maps & Frequency Counting
